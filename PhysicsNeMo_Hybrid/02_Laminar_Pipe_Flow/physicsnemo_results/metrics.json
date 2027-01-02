@@ -1,0 +1,59 @@
+{
+  "problem": "pipe",
+  "unit": "m/s",
+  "backend": "physicsnemo",
+  "configuration": {
+    "problem": "all",
+    "backend": "physicsnemo",
+    "sensors": 5,
+    "noise": 0.04,
+    "seed": 7,
+    "physics_weight": 1.0,
+    "bc_weight": 10.0,
+    "bias_factor": 0.65,
+    "collocation": 64,
+    "degree": 5,
+    "epochs": 1500,
+    "lr": 0.003,
+    "threads": 1,
+    "device": "cpu"
+  },
+  "metrics": {
+    "data_only": {
+      "rmse_normalized": 0.007137369747479882,
+      "rmse_physical": 0.0008921712184349852,
+      "sensor_gap_rmse_normalized": 0.005525663915648763,
+      "true_pde_rms": 0.04258852502149108,
+      "assumed_pde_rms": 0.04258852502149108,
+      "bc_rms": 0.00044249981874600053,
+      "training_seconds": 3.679700761000049
+    },
+    "physics_only": {
+      "rmse_normalized": 0.006610952740034419,
+      "rmse_physical": 0.0008263690925043024,
+      "sensor_gap_rmse_normalized": 0.008189745648225522,
+      "true_pde_rms": 0.005149364028790691,
+      "assumed_pde_rms": 0.005149364028790691,
+      "bc_rms": 0.00012209404667373747,
+      "training_seconds": 7.103047278999952
+    },
+    "hybrid": {
+      "rmse_normalized": 0.006451321855614515,
+      "rmse_physical": 0.0008064152319518144,
+      "sensor_gap_rmse_normalized": 0.007829003242121563,
+      "true_pde_rms": 0.00584240718072669,
+      "assumed_pde_rms": 0.00584240718072669,
+      "bc_rms": 0.0007932059816084802,
+      "training_seconds": 7.057532186000003
+    },
+    "hybrid_biased": {
+      "rmse_normalized": 0.04723542725095621,
+      "rmse_physical": 0.005904428406369526,
+      "sensor_gap_rmse_normalized": 0.028171025970688584,
+      "true_pde_rms": 0.1658102026378804,
+      "assumed_pde_rms": 0.09186372914388487,
+      "bc_rms": 0.005922428797930479,
+      "training_seconds": 6.88497388899998
+    }
+  }
+}
